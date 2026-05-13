@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Створення аудиторського звіту | Портал енергоаудиту</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <strong>Портал енергоаудиту</strong>
+        <span>Захищений доступ для комерційних будівель</span>
+      </a>
+      <nav class="menu">
+        <a href="/">Головна</a>
+        <a href="/dashboard.html">Панель</a>
+        <a href="/energy.html">Дані енергоспоживання</a>
+        <a href="/report-upload.html">Завантажити PDF</a>
+        <a href="/reports.html">Звіти</a>
+        <button id="logoutBtn" type="button">Вийти</button>
+      </nav>
+    </div>
+  </header>
+  <main class="page-main form-layout">
+    <section class="form-panel">
+      <span class="eyebrow">Аудиторський звіт</span>
+      <h1 class="section-title">Готуй звіт без боротьби з перевантаженою панеллю керування.</h1>
+      <p>Ця сторінка відділяє текстову частину аудиту від завантажень файлів і сирих даних споживання.</p>
+      <form id="reportForm">
+        <label>Електронна пошта клієнта<input name="clientEmail" type="email" required></label>
+        <label>Назва будівлі<input name="buildingName" required></label>
+        <label>Період<input name="period" required></label>
+        <label>Споживання, кВт·год<input name="energyKwh" type="number" min="0" step="0.01" required></label>
+        <label>Підсумок<textarea name="summary" required minlength="10"></textarea></label>
+        <label>Рекомендації<textarea name="recommendations" required minlength="10"></textarea></label>
+        <button class="primary" type="submit">Створити звіт</button>
+      </form>
+    </section>
+    <aside class="form-photo photo-card">
+      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80" alt="Документація аудиту та робочий простір">
+      <div class="photo-copy">
+        <h2>Зручне написання звіту</h2>
+        <p>Працюй в одному фокусному середовищі для підсумку та рекомендацій, поки санітизація й PDF-екранування продовжують захищати вміст.</p>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>
+        <strong>Портал енергоаудиту</strong>
+        <p>Окрема сторінка для підготовки структурованих результатів аудиту та рекомендацій.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/energy.html">Дані</a>
+        <a href="/report-upload.html">Завантажити PDF</a>
+        <a href="/reports.html">Звіти</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

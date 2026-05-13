@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вхід | Портал енергоаудиту</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <strong>Портал енергоаудиту</strong>
+        <span>Захищений доступ для комерційних будівель</span>
+      </a>
+      <nav class="menu">
+        <a href="/">Головна</a>
+        <a href="/register.html">Реєстрація</a>
+        <a href="/login.html">Вхід</a>
+        <a href="/dashboard.html">Панель</a>
+        <a href="/reports.html">Звіти</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-main form-layout auth-layout">
+    <section class="form-panel auth-panel">
+      <h1 class="section-title">Вхід</h1>
+      <form id="loginForm">
+        <label>Електронна пошта<input name="email" type="email" required></label>
+        <label>Пароль<input name="password" type="password" required></label>
+        <button class="primary" type="submit">Увійти</button>
+      </form>
+      <p class="muted-note">Тестовий адміністратор: <code>admin@audit.local</code> / <code>AdminPass123</code></p>
+    </section>
+    <aside class="form-photo photo-card auth-photo">
+      <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=1200&q=80" alt="Робоче місце зі звітами та аналітикою">
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>
+        <strong>Портал енергоаудиту</strong>
+        <p>Сценарій входу працює на PassportJS-сесіях та захищений rate limiting.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Головна</a>
+        <a href="/register.html">Реєстрація</a>
+        <a href="/dashboard.html">Панель</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

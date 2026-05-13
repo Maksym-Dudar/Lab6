@@ -1,0 +1,29 @@
+{
+  "name": "energy-audit-security-portal",
+  "version": "1.0.0",
+  "description": "Variant 7 secure energy audit portal with PassportJS, RBAC, CSRF, captcha and secure PDF upload.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "check": "node --check server.js && node --check config/passport.js && node --check models/store.js && node --check middleware/auth.js && node --check middleware/security.js && node --check routes/auth.js && node --check routes/api.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "escape-html": "^1.0.3",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "multer": "^2.0.2",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "pdfkit": "^0.18.0",
+    "svg-captcha": "^1.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Портал енергоаудиту</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <strong>Портал енергоаудиту</strong>
+        <span>Захищений доступ для комерційних будівель</span>
+      </a>
+      <nav class="menu">
+        <a href="/">Головна</a>
+        <a href="/register.html">Реєстрація</a>
+        <a href="/login.html">Вхід</a>
+        <a href="/dashboard.html">Панель</a>
+        <a href="/reports.html">Звіти</a>
+        <button id="logoutBtn" type="button">Вийти</button>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Проводь енергоаудит без хаосу в інтерфейсі та без дірок у безпеці.</h1>
+      <p class="lead">Застосунок поєднує PassportJS-сесії, рольовий доступ, captcha, CSRF-захист, безпечну роботу з PDF і зрозумілі сценарії для аудиторів, клієнтів та адміністратора.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="/register.html">Створити акаунт</a>
+        <a class="button" href="/dashboard.html">Відкрити панель</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1400&q=80" alt="Сучасний інтер'єр комерційної будівлі">
+      <div class="hero-badge">
+        <strong>Фото, звіти та дії розділені по ролях і сторінках.</strong>
+        <div class="data">Аудитори створюють. Клієнти переглядають. Адміністратор керує.</div>
+      </div>
+    </div>
+  </section>
+  <main class="page-main">
+    <section class="grid-3">
+      <article class="card">
+        <h2>Ролі в системі</h2>
+        <p><strong>Аудитор</strong> збирає дані споживання, готує звіти та завантажує PDF-файли.</p>
+        <p><strong>Клієнт</strong> бачить лише власні звіти та власні енергетичні записи.</p>
+        <p><strong>Адміністратор</strong> керує користувачами і переглядає системні логи.</p>
+      </article>
+      <article class="card">
+        <h2>Стек безпеки</h2>
+        <p>Паролі хешуються через bcrypt, форми використовують CSRF-токени, реєстрація потребує captcha, а завантаження приймає лише перевірені PDF-файли з обмеженням розміру.</p>
+      </article>
+      <article class="card">
+        <h2>Робочі сценарії</h2>
+        <p>Використовуй хаб для переходу до внесення енергетичних даних, створення аудиторських звітів, завантаження PDF або перегляду клієнтських звітів.</p>
+        <div class="inline-actions">
+          <a class="button" href="/energy.html">Дані енергоспоживання</a>
+          <a class="button" href="/report-create.html">Новий звіт</a>
+        </div>
+      </article>
+    </section>
+    <section class="photo-grid">
+      <article class="photo-card">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" alt="Фасад комерційної офісної будівлі">
+        <div class="photo-copy">
+          <h2>Комерційні об'єкти</h2>
+          <p>Відстежуй періоди, клієнтську належність і результати аудиту в більш спокійному робочому процесі.</p>
+        </div>
+      </article>
+      <article class="photo-card">
+        <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=80" alt="Архітектурна деталь офісної будівлі">
+        <div class="photo-copy">
+          <h2>Готові матеріали для звітності</h2>
+          <p>Генеруй безпечні PDF-експорти й залишай завантаження тільки у форматі, який вимагає завдання.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>
+        <strong>Портал енергоаудиту</strong>
+        <p>Курсовий проєкт для захищених аудиторських сценаріїв з PassportJS, RBAC, CSRF-захистом і безпечною роботою зі звітами.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Головна</a>
+        <a href="/dashboard.html">Панель</a>
+        <a href="/reports.html">Звіти</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

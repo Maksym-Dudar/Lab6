@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дані енергоспоживання | Портал енергоаудиту</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <strong>Портал енергоаудиту</strong>
+        <span>Захищений доступ для комерційних будівель</span>
+      </a>
+      <nav class="menu">
+        <a href="/">Головна</a>
+        <a href="/dashboard.html">Панель</a>
+        <a href="/report-create.html">Створити звіт</a>
+        <a href="/report-upload.html">Завантажити PDF</a>
+        <a href="/reports.html">Звіти</a>
+        <button id="logoutBtn" type="button">Вийти</button>
+      </nav>
+    </div>
+  </header>
+  <main class="page-main form-layout">
+    <section class="form-panel">
+      <span class="eyebrow">Сценарій аудитора</span>
+      <h1 class="section-title">Зберігай дані енергоспоживання в окремій фокусній формі.</h1>
+      <p>На цій сторінці можна записати виміряне споживання будівлі та прив'язати його до конкретного акаунта клієнта.</p>
+      <form id="energyForm">
+        <label>Електронна пошта клієнта<input name="clientEmail" type="email" required></label>
+        <label>Назва будівлі<input name="buildingName" required></label>
+        <label>Період<input name="period" placeholder="2026-Q2" required></label>
+        <label>кВт·год<input name="kwh" type="number" min="0" step="0.01" required></label>
+        <label>Примітки<textarea name="notes"></textarea></label>
+        <button class="primary" type="submit">Зберегти дані</button>
+      </form>
+    </section>
+    <aside class="form-photo photo-card">
+      <img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&q=80" alt="Панель керування енергоспоживанням">
+      <div class="photo-copy">
+        <h2>Структуровані вимірювання</h2>
+        <p>Тримай період, примітки й значення кВт·год впорядкованими ще до того, як вони підуть у звіти та рекомендації.</p>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>
+        <strong>Портал енергоаудиту</strong>
+        <p>Окрема сторінка для внесення клієнтських даних енергоспоживання.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/dashboard.html">Панель</a>
+        <a href="/report-create.html">Створити звіт</a>
+        <a href="/reports.html">Звіти</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

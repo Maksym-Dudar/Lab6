@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Реєстрація | Портал енергоаудиту</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <strong>Портал енергоаудиту</strong>
+        <span>Захищений доступ для комерційних будівель</span>
+      </a>
+      <nav class="menu">
+        <a href="/">Головна</a>
+        <a href="/register.html">Реєстрація</a>
+        <a href="/login.html">Вхід</a>
+        <a href="/dashboard.html">Панель</a>
+        <a href="/reports.html">Звіти</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-main form-layout auth-layout">
+    <section class="form-panel auth-panel">
+      <h1 class="section-title">Реєстрація</h1>
+      <form id="registerForm">
+        <label>Ім'я<input name="name" required minlength="2" maxlength="80"></label>
+        <label>Електронна пошта<input name="email" type="email" required></label>
+        <label>Пароль<input name="password" type="password" required minlength="8" placeholder="Мінімум 8 символів, велика літера і цифра"></label>
+        <label>Роль<select name="role" required><option value="client">клієнт</option><option value="auditor">аудитор</option></select></label>
+        <div class="captcha" id="captchaBox"></div>
+        <div class="inline-actions">
+          <button type="button" id="refreshCaptcha">Оновити captcha</button>
+        </div>
+        <label>Капча<input name="captcha" required autocomplete="off"></label>
+        <button class="primary" type="submit">Зареєструватися</button>
+      </form>
+    </section>
+    <aside class="form-photo photo-card auth-photo">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80" alt="Команда переглядає дані енергоефективності">
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>
+        <strong>Портал енергоаудиту</strong>
+        <p>Сценарій реєстрації для аудиторів і клієнтів з акцентом на вимоги завдання та контроль безпеки.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Головна</a>
+        <a href="/login.html">Вхід</a>
+        <a href="/dashboard.html">Панель</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

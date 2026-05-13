@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Звіти | Портал енергоаудиту</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <strong>Портал енергоаудиту</strong>
+        <span>Захищений доступ для комерційних будівель</span>
+      </a>
+      <nav class="menu">
+        <a href="/">Головна</a>
+        <a href="/dashboard.html">Панель</a>
+        <a href="/energy.html">Дані енергоспоживання</a>
+        <a href="/report-create.html">Створити звіт</a>
+        <a href="/report-upload.html">Завантажити PDF</a>
+        <button id="logoutBtn" type="button">Вийти</button>
+      </nav>
+    </div>
+  </header>
+  <main class="page-main">
+    <section class="card">
+      <span class="eyebrow">Перегляд для клієнта й аудитора</span>
+      <h1 class="section-title">Переглядай аудиторські звіти на окремій сторінці.</h1>
+      <p>Клієнти бачать лише власні записи, а аудитори й адміністратор можуть переглядати повний список у межах своїх прав.</p>
+    </section>
+    <section id="reportsList" class="list-block"></section>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>
+        <strong>Портал енергоаудиту</strong>
+        <p>Сторінка перегляду звітів із можливістю завантаження безпечних PDF-експортів.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/dashboard.html">Панель</a>
+        <a href="/report-create.html">Створити звіт</a>
+        <a href="/report-upload.html">Завантажити PDF</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Завантаження PDF-звіту | Портал енергоаудиту</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <strong>Портал енергоаудиту</strong>
+        <span>Захищений доступ для комерційних будівель</span>
+      </a>
+      <nav class="menu">
+        <a href="/">Головна</a>
+        <a href="/dashboard.html">Панель</a>
+        <a href="/energy.html">Дані енергоспоживання</a>
+        <a href="/report-create.html">Створити звіт</a>
+        <a href="/reports.html">Звіти</a>
+        <button id="logoutBtn" type="button">Вийти</button>
+      </nav>
+    </div>
+  </header>
+  <main class="page-main form-layout">
+    <section class="form-panel">
+      <span class="eyebrow">Захищене завантаження</span>
+      <h1 class="section-title">Завантажуй PDF-звіт на окремій сторінці без зайвого шуму.</h1>
+      <p>Приймаються лише PDF-файли, розмір обмежений, а бекенд додатково перевіряє сигнатуру PDF після завантаження.</p>
+      <form id="uploadForm" enctype="multipart/form-data">
+        <label>Електронна пошта клієнта<input name="clientEmail" type="email" required></label>
+        <label>PDF-файл<input name="report" type="file" accept="application/pdf" required></label>
+        <button class="primary" type="submit">Завантажити PDF</button>
+      </form>
+    </section>
+    <aside class="form-photo photo-card">
+      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80" alt="Люди переглядають документи в переговорній">
+      <div class="photo-copy">
+        <h2>Контрольований файловий потік</h2>
+        <p>Відокремлення завантаження від написання звіту робить демонстрацію чистішою і краще показує історію захисту PDF у межах завдання.</p>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>
+        <strong>Портал енергоаудиту</strong>
+        <p>Окрема сторінка для завантаження PDF з обмеженнями типу та розміру файлу.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/dashboard.html">Панель</a>
+        <a href="/report-create.html">Створити звіт</a>
+        <a href="/reports.html">Звіти</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
